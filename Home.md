@@ -1,5 +1,5 @@
 *Welcome to the OBeEX2 wiki- The maze of waze!*
-[] file:///C:/Users/dalia/Downloads/_תמונה%20לויקי.html
+[] https://imgur.com/8hjAACY
 
 This project represent 5 calsses:
 
