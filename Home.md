@@ -80,30 +80,30 @@ This method will give us the collection  of edges in the graph.
 
 This class draw the the grap.
 
-*Graph_Algo Class:*
+**Graph_Algo Class:**
 In this class we have difrent algoritems that solve diffrents problems on our graph! 
 
-*Init:* 
+**Init:** 
 This method will get a graph from the user or from a file and create the graph.
 
-*Copy:* 
+**Copy:** 
 This method will copy a graph.
 
-*Save:* 
+**Save:** 
 This method saves the graph as a file.
 
-*IsConnected:* 
+**IsConnected:** 
 
 This method will check if the graph is connect.
 A connect graph is a graph witch each node can get to all other 
 node in the graph.
 when we want to connect a new edge,if this edge is already exist(we have this src and dest but not the same weight) we will add the new edge with the new weight. 
 
-*ShortestPathDist:*
+**ShortestPathDist:**
 This method returns the length of the shortest path between src to dest.
 ShortestPath: with this method we can have the shortest pass between 2 node (src,des).
 
-*TSP:* 
+**TSP:** 
 
 This method will get a list of nodes and will find a path that will visits all those node on the list.  
 We will send the graph to the IsConnect function, if the graph is not connected we have a function that will copy our graph, remove all the nodes that aren't on the list, and then if the graph is conneded- we will send back the new graph to TSP function, if not we will return null (because TSP is working only on a connecnted list.
