@@ -43,7 +43,7 @@ In order to build Edge there is some constructor:
 -  Constructor that get (Src, Dest, Weight ,tag)
 -  Copy constructor.
 
-**DGraph Class:** 
+***DGraph Class:*** 
 
 A graph builts by points and edges. 
 Each graph contain a collection of node and a collectiom of edges, 
@@ -51,32 +51,33 @@ Our information of nodes and edges is saves on HashMaps to helps us gets informa
 
 **main methods:**
 
-**AddNode:**
+**- AddNode:**
 
  This method will add a node to the graph.
 
-**Connect:**
+**- Connect:**
 
  This method connect between 2 node(src,des), in this way we have our new edge on the graph.
 
-**RemoveNode:**
+**- RemoveNode:**
 
 This method will delete a certain node from the graph , with each node that we are deleting we will also delete all of the nodes that are connectes to it.To do so we will first delete the specific node from our collection of nodes (from the HashMap), and then we will pass on all HashMaps of edges and delete all the edges that connect to this node.
 
-**RemoveEdge:**
+**- RemoveEdge:**
 
  This method delete an edge from the graph.
 
-*GetV:* 
+*- GetV:* 
 This method will give us the collection of nodes in the graph.
 
-*GetE:* 
+*- GetE:* 
 This method will give us the collection  of edges in the graph.
 
-*GetMC:*
+*- GetMC:*
  brings the modeCount
 
-*GUI Class*
+***GUI Class***
+
 This class draw the the grap.
 
 *Graph_Algo Class:*
