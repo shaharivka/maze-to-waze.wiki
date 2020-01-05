@@ -2,7 +2,9 @@
 
 
 This project represent 5 calsses:
+
 **nodedata Class:**
+
 This class will build a single node,Each node contains:
 *Key* 
 - the ID of the created node in the graph.
@@ -19,7 +21,8 @@ In order to build nodedata there is some constructor:
 - Constructor ( key, location ,weight ,tag)
 - Copy constructor-gets another node and copy it .
 
-*edgedata Class:*
+**edgedata Class:**
+
 This class will build an edge between two nodes.
 Each Edge contain:
 *Src*
@@ -33,22 +36,29 @@ the detestation of the edge,that mean the node we are headed to .
 *Info*
 this is for us to have info on what we are working on.
 In order to build Edge there is some constructor:
-- Defult constructor.
-- Constructor that get (Src, Dest, Weight ,tag)
-- Copy constructor.
-*DGraph Class:*  
+
+-  Defult constructor.
+-  Constructor that get (Src, Dest, Weight ,tag)
+-  Copy constructor.
+
+**DGraph Class:** 
 A graph builts by points and edges. 
 Each graph contain a collection of node and a collectiom of edges, 
 Our information of nodes and edges is saves on HashMaps to helps us gets information effectively.
 
-*main methods:*
-*AddNode:*
+**main methods:**
+
+**AddNode:**
+
  This method will add a node to the graph.
-*Connect:*
+**Connect:**
+
  This method connect between 2 node(src,des), in this way we have our new edge on the graph.
-*RemoveNode:* 
+**RemoveNode:**
+
 This method will delete a certain node from the graph , with each node that we are deleting we will also delete all of the nodes that are connectes to it.To do so we will first delete the specific node from our collection of nodes (from the HashMap), and then we will pass on all HashMaps of edges and delete all the edges that connect to this node.
-*RemoveEdge:*
+**RemoveEdge:**
+
  This method delete an edge from the graph.
 *GetV:* 
 This method will give us the collection of nodes in the graph.
