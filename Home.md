@@ -1,5 +1,5 @@
 *Welcome to the OBeEX2 wiki- The maze of waze!*
-![](https://imgur.com/8hjAACY)
+![](https://im6.ezgif.com/tmp/ezgif-6-173f9b98fb86.png)
 
 This project represent 5 calsses:
 
