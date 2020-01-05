@@ -2,7 +2,7 @@
 
 
 This project represent 5 calsses:
-- nodedata Class:
+**nodedata Class:**
 This class will build a single node,Each node contains:
 *Key* 
 - the ID of the created node in the graph.
