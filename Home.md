@@ -1,5 +1,5 @@
 *Welcome to the OBeEX2 wiki- The maze of waze!*
-![תמונה לויקי](https://user-images.githubusercontent.com/57682267/71815554-83043d00-3088-11ea-8625-55c611cb2d22.png)
+
 
 ![](https://im6.ezgif.com/tmp/ezgif-6-173f9b98fb86.png)
 
