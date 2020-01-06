@@ -1,6 +1,6 @@
 *Welcome to the OBeEX2 wiki- The maze of waze!*
 
-
+![wikipicture](https://user-images.githubusercontent.com/57682267/71815639-c6f74200-3088-11ea-8853-0cad24274217.png)
 ![](https://im6.ezgif.com/tmp/ezgif-6-173f9b98fb86.png)
 
 This project represent 5 calsses:
